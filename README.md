@@ -107,11 +107,11 @@ Here are some screenshots of the project.
 
 ### Movie Search Results
 
-![Search Results](screenshots/search-results.png)
+![Search Results](screenshots/search_results.png)
 
 ### Movie Details
 
-![Movie Details](screenshots/movie-details.png)
+![Movie Details](screenshots/movie_details.png)
 
 ## 🧠 What I Learned
 
